@@ -1,9 +1,10 @@
 /* 선행 SUNHAENG — 세상을 잇는 선한 영향력 — installable offline shell (own service worker, scope ./) */
-const CACHE = "sunhaeng-v1";
+const CACHE = "sunhaeng-v3";
 const CORE = [
   "./",
   "./index.html",
   "./manifest.json",
+  "./pwa-install.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon-180.png"
