@@ -14,8 +14,8 @@
     "browser"
   ],
   "orientation": "any",
-  "background_color": "#FFFCF5",
-  "theme_color": "#FF7A59",
+  "background_color": "#FFF6E6",
+  "theme_color": "#FFB366",
   "categories": [
     "social",
     "education",
