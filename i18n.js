@@ -6,6 +6,8 @@ window.SUN_I18N = {
     zh: ["中文", "ZH"], es: ["Español", "ES"]
   },
   T: {
+    "ccs.mode1": ["🏛️ 선행 고객센터", "🏛️ Sunhaeng support", "🏛️ ソンヘン窓口", "🏛️ 善行客服", "🏛️ Atención Sunhaeng"],
+    "ccs.mode2": ["✨ 일반 AI", "✨ General AI", "✨ 一般AI", "✨ 通用 AI", "✨ IA general"],
     "brand.tagline": ["세상을 잇는 선한 영향력", "Good influence that connects the world", "世界をつなぐ善き影響力", "连接世界的善影响力", "Una influencia buena que conecta el mundo"],
     "nav.projects": ["프로젝트", "Projects", "プロジェクト", "项目", "Proyectos"],
     "nav.philosophy": ["철학", "Philosophy", "哲学", "理念", "Filosofía"],
