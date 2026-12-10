@@ -216,7 +216,7 @@ window.SUN_I18N = {
     "addr.copy": ["주소 복사", "Copy address", "アドレスをコピー", "复制地址", "Copiar dirección"],
     "addr.copied": ["주소를 복사했어요", "Address copied", "アドレスをコピーしました", "地址已复制", "Dirección copiada"],
     "addr.f1t": ["호스팅", "Hosting", "ホスティング", "托管", "Alojamiento"],
-    "addr.f1v": ["GitHub Pages 무료", "GitHub Pages free", "GitHub Pages 無料", "GitHub Pages 免费", "GitHub Pages gratis"],
+    "addr.f1v": ["Cloudflare Pages 무료", "Cloudflare Pages free", "Cloudflare Pages 無料", "Cloudflare Pages 免费", "Cloudflare Pages gratis"],
     "addr.f2t": ["서버", "Server", "サーバー", "服务器", "Servidor"],
     "addr.f2v": ["없음 (정적)", "None (static)", "なし（静的）", "无（静态）", "Ninguno (estático)"],
     "addr.f3t": ["결제", "Payment", "決済", "支付", "Pago"],
@@ -256,7 +256,7 @@ window.SUN_I18N = {
     "set.saved": ["변경 내용은 이 기기에만 저장됩니다", "Changes are saved on this device only", "変更はこの端末にのみ保存されます", "更改仅保存在本机", "Los cambios se guardan solo en este dispositivo"],
     "set.close": ["닫기", "Close", "閉じる", "关闭", "Cerrar"],
 
-    "pm.title": ["새 창에서 열립니다", "Opens in a new tab", "新しいタブで開きます", "在新标签页中打开", "Se abre en una pestaña nueva"],
+    "pm.title": ["앱에서 이어집니다", "Continues in the app", "アプリで続きます", "在应用中继续", "Continúa en la app"],
     "pm.desc": [
       "「선행」의 프로젝트 앱으로 이동합니다. 결제와 개인정보 입력은 없습니다.",
       "This opens the project's app. No payment and no personal details.",
@@ -265,11 +265,11 @@ window.SUN_I18N = {
       "Se abre la app del proyecto. Sin pagos ni datos personales."
     ],
     "pm.note": [
-      "각 앱은 휴대폰 홈 화면에 추가해 아이콘으로 쓸 수 있습니다.",
-      "Add any app to your phone's home screen to use it like an app.",
-      "各アプリはスマホのホーム画面に追加してアイコンとして使えます。",
-      "可将每个应用添加到手机主屏幕，像应用一样使用。",
-      "Puedes añadir cada app a la pantalla de inicio del móvil y usarla como una app."
+      "앱이 바로 열리지 않으면, 피클 탭 목록에서 해당 앱을 눌러 주세요.",
+      "If it does not open, tap the app in your Pickle tab list.",
+      "すぐに開かない場合は、Pickleのタブ一覧からそのアプリを押してください。",
+      "若未立即打开，请在 Pickle 标签列表中点击该应用。",
+      "Si no se abre, toca la app en la lista de pestañas de Pickle."
     ],
     "pm.close": ["닫기", "Close", "閉じる", "关闭", "Cerrar"],
 
@@ -349,11 +349,11 @@ window.SUN_I18N = {
       "Según la ley coreana de donaciones, la recaudación formal solo es posible tras el registro. Por eso ahora es una simulación; en la fase formal los recibos se emiten a través de las fundaciones asociadas a SEONHAENG."
     ],
     "ccs.a8": [
-      "공식 주소는 wewinjps.github.io/sunhaeng 입니다. 각 앱은 /jjalpun, /gachion, /worthweave, /seoromarket, /thenus 로 열립니다. 모두 무료 정적 호스팅이라 운영 비용이 0원입니다.",
-      "The official address is wewinjps.github.io/sunhaeng. Each app opens at /jjalpun, /gachion, /worthweave, /seoromarket and /thenus. All use free static hosting, so running costs are zero.",
-      "公式アドレスは wewinjps.github.io/sunhaeng です。各アプリは /jjalpun、/gachion、/worthweave、/seoromarket、/thenus で開きます。すべて無料の静的ホスティングで運用費は0円です。",
-      "官方地址是 wewinjps.github.io/sunhaeng。各应用分别位于 /jjalpun、/gachion、/worthweave、/seoromarket、/thenus。全部使用免费静态托管，运营成本为0元。",
-      "La dirección oficial es wewinjps.github.io/sunhaeng. Cada app se abre en /jjalpun, /gachion, /worthweave, /seoromarket y /thenus. Todo usa alojamiento estático gratuito, así que el coste es cero."
+      "공식 주소는 sunhaeng.pages.dev 입니다. 각 앱은 /jjalpun, /gachion, /worthweave, /seoromarket, /thenus 로 열립니다. 모두 무료 정적 호스팅이라 운영 비용이 0원입니다.",
+      "The official address is sunhaeng.pages.dev. Each app opens at /jjalpun, /gachion, /worthweave, /seoromarket and /thenus. All use free static hosting, so running costs are zero.",
+      "公式アドレスは sunhaeng.pages.dev です。各アプリは /jjalpun、/gachion、/worthweave、/seoromarket、/thenus で開きます。すべて無料の静的ホスティングで運用費は0円です。",
+      "官方地址是 sunhaeng.pages.dev。各应用分别位于 /jjalpun、/gachion、/worthweave、/seoromarket、/thenus。全部使用免费静态托管，运营成本为0元。",
+      "La dirección oficial es sunhaeng.pages.dev. Cada app se abre en /jjalpun, /gachion, /worthweave, /seoromarket y /thenus. Todo usa alojamiento estático gratuito, así que el coste es cero."
     ],
     "ccs.feedTitle": ["하고 싶은 말씀을 남겨 주세요", "Leave us a note", "ご意見をお聞かせください", "请留下您的意见", "Déjanos tu mensaje"],
     "ccs.feedD": [
