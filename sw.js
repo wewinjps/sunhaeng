@@ -1,5 +1,5 @@
 /* 선행 SUNHAENG — 세상을 잇는 선한 영향력 — installable offline shell (own service worker, scope ./) */
-const CACHE = "sunhaeng-v13";
+const CACHE = "sunhaeng-v13-i1212";
 const CORE = [
   "./",
   "./index.html",
